@@ -1,0 +1,13 @@
+node_modules
+dist
+_backup_old_*
+.sh
+
+*.bak
+setup-portfolio.sh
+fix-experience.sh
+update-hero.sh
+add-project-images.sh
+publish.sh
+unpack.cjs
+aikambe-portfolio.txt
