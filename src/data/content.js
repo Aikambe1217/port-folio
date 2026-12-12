@@ -142,8 +142,8 @@ export const projects = [
     ],
     flow: ['Tours', 'Bookings', 'Admin dashboard'],
     image: './images/flora-fauna.svg',
-    github: '',
-    demo: '',
+    github: 'private',
+    demo: 'https://flora-fauna-gar.pages.dev/',
   },
   {
     slug: 'kikoba',
