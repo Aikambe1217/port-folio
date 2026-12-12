@@ -131,7 +131,7 @@ export const projects = [
       'A tourism management platform that supports the day-to-day operations of a tourism business.',
     problem:
       'A tourism business has to keep tours, bookings and administration organised together.',
-    contribution: '',
+    contribution: 'Full stack developer',
     technologies: ['React FrameWork', 'Express', 'TailWind css'],
     features: [
       'Tour management',
